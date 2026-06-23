@@ -418,7 +418,7 @@ nav a {
     position: relative;
     color: #84ff00;
 
-text-shadow:
+    text-shadow:
     0 0 3px #84ff00,
     0 0 6px #84ff00,
     0 0 8px #c8ff80;
@@ -450,6 +450,10 @@ text-shadow:
     position: absolute;
     top: -18px;
     left: 40px;
+    box-shadow: 
+    0 0 3px #84ff00,
+    0 0 6px #84ff00,
+    0 0 8px #c8ff80;
 }
 
 .activity-content > .content {
